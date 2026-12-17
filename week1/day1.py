@@ -1,0 +1,10 @@
+name = input("请输入姓名：")
+age = input("请输入年龄：")
+city = input("请输入城市：")
+
+print("=" * 30)
+print(f"姓名：{name}")
+print(f"年龄：{age}")
+print(f"城市：{city}")
+print(f"明年我就{int(age) + 1}岁了")
+print("=" * 30)
